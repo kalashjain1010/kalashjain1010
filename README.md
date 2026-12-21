@@ -37,12 +37,14 @@
 | --- | --- | --- |
 | **Pazy Fintech Platform** | Nuxt.js · Node.js · PostgreSQL · Redis · WebSockets | End-to-end payments product, real-time updates, scaled with the company |
 | **[Expense Tracker](https://trackexpense.vercel.app/)** | React · Express · Google Sheets API · Turso | Money tracker that writes to your own Google Sheet; PWA + [Android SMS import](https://github.com/kalashjain1010/expense-tracker-mobile) |
-| **[Sargam](https://sargam-theta.vercel.app/)** | React · TypeScript · Vite | 30-day guitar course with a tuner, ear training, and a mic coach |
-| **[Who Am I?](https://who-am-i-one-eta.vercel.app/)** | React · Vite | Party quiz game: 50 rounds of cryptic clues about famous people |
-| **[Cre8Team](https://cre8-iota.vercel.app/)** | Next.js · Tailwind · Firebase | Talent-matching marketplace built with an international team |
-| **[Shoe Store](https://shoe-store-tan.vercel.app/)** | Next.js · Tailwind · Strapi | Full e-commerce experience with admin tools |
-| **[Speed Type](https://speed-type-liart.vercel.app/)** | React · Material UI | Typing-speed test with live WPM and accuracy |
-| **[Kanban Board](https://kanban-board-neon-ten.vercel.app/)** | React · TypeScript · dnd-kit | Drag-and-drop task board |
+| **[Sargam](https://sargam-theta.vercel.app/)** | React · TypeScript · Web Audio | 30-day guitar course with a tuner, metronome, ear training, progress streaks, and a mic coach |
+| **[Nation Wants to Guess](https://who-am-i-one-eta.vercel.app/)** | React · Vite | Two big-screen party games (Who Am I? and Pick Me Behaviour) with a scoreboard and round timer |
+| **[Cre8Team](https://cre8-iota.vercel.app/)** | Next.js · Tailwind · Firebase | Post a project and find people to build it with; built with an international team |
+| **[Shoe Store](https://shoe-store-tan.vercel.app/)** | Next.js · Redux Toolkit · Tailwind | Storefront with search, filters, wishlist, a bag that survives reloads, and a demo checkout |
+| **[Speed Type](https://speed-type-liart.vercel.app/)** | React · TypeScript · Vite | Typing test with a WPM chart, personal bests, and a weak-key drill built from your mistakes |
+| **[Kanban Board](https://kanban-board-neon-ten.vercel.app/)** | React · TypeScript · dnd-kit | Drag-and-drop board with task details, search, undo, dark mode, and import/export |
+| **[Threadly](https://github.com/kalashjain1010/Redit)** | Next.js · Chakra UI · Firebase | Community discussions with voting, search, dark mode, and an on-device AI thread summary |
+| **[Word Counter](https://regal-profiterole-d32bda.netlify.app/)** | React · Vite | Private writing tool: readability, keywords, platform limits, autosave, and an on-device AI summary |
 | **[Portfolio](https://kalash-portfolio.vercel.app/)** | React · Tailwind · Framer Motion | Experience, projects, and contact in one place |
 
 ➡️  More on my [pinned repos](https://github.com/kalashjain1010?tab=repositories).
