@@ -36,11 +36,14 @@
 | Project | Stack | Highlight |
 | --- | --- | --- |
 | **Pazy Fintech Platform** | Nuxt.js · Node.js · PostgreSQL · Redis · WebSockets | End-to-end payments product, real-time updates, scaled with the company |
-| **[Cre8Team](https://cre8-iota.vercel.app/)** | Next.js · Tailwind · Firebase | Talent-matching marketplace with rich interactive UI |
+| **[Expense Tracker](https://trackexpense.vercel.app/)** | React · Express · Google Sheets API · Turso | Money tracker that writes to your own Google Sheet; PWA + [Android SMS import](https://github.com/kalashjain1010/expense-tracker-mobile) |
+| **[Sargam](https://sargam-theta.vercel.app/)** | React · TypeScript · Vite | 30-day guitar course with a tuner, ear training, and a mic coach |
+| **[Who Am I?](https://who-am-i-one-eta.vercel.app/)** | React · Vite | Party quiz game: 50 rounds of cryptic clues about famous people |
+| **[Cre8Team](https://cre8-iota.vercel.app/)** | Next.js · Tailwind · Firebase | Talent-matching marketplace built with an international team |
 | **[Shoe Store](https://shoe-store-tan.vercel.app/)** | Next.js · Tailwind · Strapi | Full e-commerce experience with admin tools |
-| **[Speed Types](https://speed-type-liart.vercel.app/)** | React · Tailwind | Typing-speed app with live accuracy & WPM tracking |
-| **[Kanban Board](https://kanban-board-neon-ten.vercel.app/)** | Next.js · Tailwind | Lightweight task-management board |
-| **Portfolio (3D)** | React · Three.js · Framer Motion | An interactive 3D portfolio — code meets craft |
+| **[Speed Type](https://speed-type-liart.vercel.app/)** | React · Material UI | Typing-speed test with live WPM and accuracy |
+| **[Kanban Board](https://kanban-board-neon-ten.vercel.app/)** | React · TypeScript · dnd-kit | Drag-and-drop task board |
+| **[Portfolio](https://kalash-portfolio.vercel.app/)** | React · Tailwind · Framer Motion | Experience, projects, and contact in one place |
 
 ➡️  More on my [pinned repos](https://github.com/kalashjain1010?tab=repositories).
 
@@ -65,10 +68,6 @@
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=kalashjain1010&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=kalashjain1010&theme=tokyonight&no-frame=true&row=1&column=7&margin-w=8" alt="Trophies"/>
 </p>
 
 ---
