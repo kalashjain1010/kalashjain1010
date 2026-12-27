@@ -36,19 +36,19 @@
 | Project | Stack | Highlight |
 | --- | --- | --- |
 | **Pazy Fintech Platform** | Nuxt.js · Node.js · PostgreSQL · Redis · WebSockets | End-to-end payments product, real-time updates, scaled with the company |
-| **[Bari](https://github.com/kalashjain1010/bari)** | React · TypeScript · Node.js · PostgreSQL | Studio booking with a 3-minute hold, a sentence search, and a database rule that keeps one slot to one booking. Demo login: Meera Studio |
-| **[Khoj](https://github.com/kalashjain1010/khoj)** | React · TypeScript · Node.js · PostgreSQL | Private note search. Answers come only from the signed-in library. Demo login: Nia |
-| **[Adda](https://github.com/kalashjain1010/adda)** | React · TypeScript · WebSocket · SQLite | Living-room party game. The TV hosts, phones join with a code |
-| **[Khata](https://github.com/kalashjain1010/khata)** | React · TypeScript · Node.js · SQLite | Double-entry personal ledger with integer paise and reversing entries |
-| **[Outbox](https://github.com/kalashjain1010/outbox)** | React · TypeScript · Node.js · SQLite | Webhook queue with HMAC signatures, retries, and replay |
-| **[Expense Tracker](https://trackexpense.vercel.app/)** | React · Express · Google Sheets API · Turso | Money tracker that writes to your own Google Sheet; PWA + [Android SMS import](https://github.com/kalashjain1010/expense-tracker-mobile) |
+| **[Bari](https://kalash-bari.vercel.app/)** | React · TypeScript · Node.js · PostgreSQL | Studio booking with a 3-minute hold, a sentence search, and a database rule that keeps one slot to one booking. Demo login: Meera Studio |
+| **[Khoj](https://kalash-khoj.vercel.app/)** | React · TypeScript · Node.js · PostgreSQL | Private note search. Answers come only from the signed-in library. Demo login: Nia |
+| **[Adda](https://kalash-adda.vercel.app/)** | React · TypeScript · WebSocket · SQLite | Living-room party game. The TV hosts, phones join with a code |
+| **[Khata](https://kalash-khata.vercel.app/)** | React · TypeScript · Node.js · SQLite | Double-entry personal ledger with integer paise and reversing entries |
+| **[Outbox](https://kalash-outbox.vercel.app/)** | React · TypeScript · Node.js · SQLite | Webhook queue with HMAC signatures, retries, and replay |
+| **[Expense Tracker](https://trackexpense.vercel.app/)** | React · Express · Google Sheets API · Turso | Money tracker that writes to your own Google Sheet; PWA + [SMS import demo](https://trackexpense.vercel.app/sms) |
 | **[Sargam](https://sargam-theta.vercel.app/)** | React · TypeScript · Web Audio | 30-day guitar course with a tuner, metronome, ear training, progress streaks, and a mic coach |
 | **[Nation Wants to Guess](https://who-am-i-one-eta.vercel.app/)** | React · Vite | Two big-screen party games (Who Am I? and Pick Me Behaviour) with a scoreboard and round timer |
 | **[Cre8Team](https://cre8-iota.vercel.app/)** | Next.js · Tailwind · Firebase | Post a project and find people to build it with; built with an international team |
 | **[Shoe Store](https://shoe-store-tan.vercel.app/)** | Next.js · Redux Toolkit · Tailwind | Storefront with search, filters, wishlist, a bag that survives reloads, and a demo checkout |
 | **[Speed Type](https://speed-type-liart.vercel.app/)** | React · TypeScript · Vite | Typing test with a WPM chart, personal bests, and a weak-key drill built from your mistakes |
 | **[Kanban Board](https://kanban-board-neon-ten.vercel.app/)** | React · TypeScript · dnd-kit | Drag-and-drop board with task details, search, undo, dark mode, and import/export |
-| **[Threadly](https://github.com/kalashjain1010/Redit)** | Next.js · Chakra UI · Firebase | Community discussions with voting, search, dark mode, and an on-device AI thread summary |
+| **[Threadly](https://kalash-threadly.vercel.app/)** | Next.js · Chakra UI · Firebase | Community discussions with voting, search, dark mode, and an on-device AI thread summary |
 | **[Word Counter](https://regal-profiterole-d32bda.netlify.app/)** | React · Vite | Private writing tool: readability, keywords, platform limits, autosave, and an on-device AI summary |
 | **[Portfolio](https://kalash-portfolio.vercel.app/)** | React · Tailwind · Framer Motion | Experience, projects, and contact in one place |
 
