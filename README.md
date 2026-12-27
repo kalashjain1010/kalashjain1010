@@ -36,6 +36,11 @@
 | Project | Stack | Highlight |
 | --- | --- | --- |
 | **Pazy Fintech Platform** | Nuxt.js · Node.js · PostgreSQL · Redis · WebSockets | End-to-end payments product, real-time updates, scaled with the company |
+| **[Bari](https://github.com/kalashjain1010/bari)** | React · TypeScript · Node.js · PostgreSQL | Studio booking with a 3-minute hold, a sentence search, and a database rule that keeps one slot to one booking. Demo login: Meera Studio |
+| **[Khoj](https://github.com/kalashjain1010/khoj)** | React · TypeScript · Node.js · PostgreSQL | Private note search. Answers come only from the signed-in library. Demo login: Nia |
+| **[Adda](https://github.com/kalashjain1010/adda)** | React · TypeScript · WebSocket · SQLite | Living-room party game. The TV hosts, phones join with a code |
+| **[Khata](https://github.com/kalashjain1010/khata)** | React · TypeScript · Node.js · SQLite | Double-entry personal ledger with integer paise and reversing entries |
+| **[Outbox](https://github.com/kalashjain1010/outbox)** | React · TypeScript · Node.js · SQLite | Webhook queue with HMAC signatures, retries, and replay |
 | **[Expense Tracker](https://trackexpense.vercel.app/)** | React · Express · Google Sheets API · Turso | Money tracker that writes to your own Google Sheet; PWA + [Android SMS import](https://github.com/kalashjain1010/expense-tracker-mobile) |
 | **[Sargam](https://sargam-theta.vercel.app/)** | React · TypeScript · Web Audio | 30-day guitar course with a tuner, metronome, ear training, progress streaks, and a mic coach |
 | **[Nation Wants to Guess](https://who-am-i-one-eta.vercel.app/)** | React · Vite | Two big-screen party games (Who Am I? and Pick Me Behaviour) with a scoreboard and round timer |
