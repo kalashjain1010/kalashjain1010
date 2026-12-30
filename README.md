@@ -36,6 +36,7 @@
 | Project | Stack | Highlight |
 | --- | --- | --- |
 | **Pazy Fintech Platform** | Nuxt.js · Node.js · PostgreSQL · Redis · WebSockets | End-to-end payments product, real-time updates, scaled with the company |
+| **[House Designer](https://house-designer-rosy.vercel.app/)** | React · TypeScript · Three.js · Vite | Plot size, walls, furniture, and a 3D walkthrough. Guidance only, not a permit drawing |
 | **[Bari](https://kalash-bari.vercel.app/)** | React · TypeScript · Node.js · PostgreSQL | Studio booking with a 3-minute hold, a sentence search, and a database rule that keeps one slot to one booking. Demo login: Meera Studio |
 | **[Khoj](https://kalash-khoj.vercel.app/)** | React · TypeScript · Node.js · PostgreSQL | Private note search. Answers come only from the signed-in library. Demo login: Nia |
 | **[Adda](https://kalash-adda.vercel.app/)** | React · TypeScript · WebSocket · SQLite | Living-room party game. The TV hosts, phones join with a code |
